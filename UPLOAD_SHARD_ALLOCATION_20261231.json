@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-12-31T05:27:15Z",
+  "commit_budget": {"server_limit_per_hour": 500, "scheduler_cap_per_hour": 400, "max_workers_per_repo": 4, "batch_target_files": 256, "batch_request_bytes": 8388608},
+  "accounts": {
+    "xinshixiaojie": {
+      "FMO": {"machine": 1, "prefix": "FMO_20261231/02_processed/machine1/", "unique": true},
+      "rna": {"machine": 1, "prefix": "RNA/20261231/machine1/"},
+      "cirRNA": {"machine": 1, "prefix": "circRNA/20261231/machine1/"},
+      "psib": {"machine": 1, "prefix": "PsiBind/20261231/machine1/"},
+      "idr": {"machine": 1, "prefix": "IDR/20261231/machine1/"}
+    },
+    "wuwangwansui": {
+      "rna2": {"machine": 2, "prefix": "RNA/20261231/machine2/"},
+      "rna3": {"machine": 3, "prefix": "RNA/20261231/machine3/"},
+      "circlrna2": {"machine": 2, "prefix": "circRNA/20261231/machine2/"},
+      "psibi": {"machine": 2, "prefix": "PsiBind/20261231/machine2/"},
+      "psib2": {"machine": 3, "prefix": "PsiBind/20261231/machine3/"},
+      "idr2": {"machine": "2+3", "prefix": "IDR/20261231/machine<n>/"}
+    }
+  },
+  "deduplication": "remote SHA-256 first, MIRROR_OF required for cross-account mirror"
+}
