@@ -1,0 +1,54 @@
+{
+  "generated_utc": "2026-12-31T05:31:40Z",
+  "accounts": {
+    "xinshixiaojie": {
+      "rna": [
+        "rna"
+      ],
+      "circrna": [
+        "cirRNA",
+        "circrna-evidence-v6"
+      ],
+      "psibind": [
+        "psib"
+      ],
+      "fmo": [
+        "FMO"
+      ],
+      "idr": [
+        "idr"
+      ]
+    },
+    "wuwangwansui": {
+      "rna": [
+        "rna2",
+        "rna3"
+      ],
+      "circrna": [
+        "circlrna2"
+      ],
+      "psibind": [
+        "psibi",
+        "psib2"
+      ],
+      "idr": [
+        "idr2"
+      ]
+    },
+    "weierlitesaigao": {
+      "rna": [
+        "rrna"
+      ],
+      "circrna": [
+        "circlernaa"
+      ],
+      "psibind": [
+        "psibindd"
+      ],
+      "fmo": [],
+      "idr": []
+    }
+  },
+  "deduplication": "remote SHA-256 first, one canonical source path, mirror metadata required",
+  "credential_policy": "token held in process memory only"
+}
