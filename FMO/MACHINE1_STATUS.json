@@ -1,0 +1,53 @@
+{
+  "machine": "machine1",
+  "project": "FMO",
+  "local_root": "/inspire/ssd/project/sais-lifescience/public/zqlin/wendiproject",
+  "repositories": [
+    "xinshixiaojie/FMO"
+  ],
+  "remote_prefix": "FMO_20261231/02_processed/",
+  "status": "paused_rate_limit",
+  "remote_existing_reused": [
+    "FMO_20261231/01_checkpoints/v16/qfan16-training-30.zip",
+    "FMO_20261231/01_checkpoints/v16/qfan16-training-60.zip",
+    "FMO_20261231/01_checkpoints/v16/qfan16-training-standard.zip"
+  ],
+  "completed_local_scopes": [
+    "FMO",
+    "FMO-core"
+  ],
+  "active_local_scopes": [
+    "FMO_server",
+    "FMO_experiments",
+    "QFAN-v10",
+    "QFAN-v11",
+    "QFAN-v12"
+  ],
+  "cache_files": [
+    "/tmp/fmo_FMO_upload_cache.json",
+    "/tmp/fmo_FMO-core_upload_cache.json",
+    "/tmp/fmo_FMO_server_upload_cache.json"
+  ],
+  "raw_data_policy": "exclude raw coordinates and reproducible caches, retain manifests, processed outputs, code, configs, reports, checkpoints and hashes",
+  "last_update_utc": "2026-12-31T05:24:12.089090+00:00",
+  "rate_limit": "ModelScope 500 commits/hour, retry-after observed ~1324s",
+  "coordination_docs": [
+    "../COORDINATION_PLAN_20261231.md",
+    "../ACCOUNT_REPO_MATRIX_20261231.md",
+    "../REPO_REGISTRY_TWO_ACCOUNTS.json"
+  ],
+  "pending_scopes": [
+    "FMO_server curated",
+    "FMO_experiments processed outputs",
+    "QFAN-v10",
+    "QFAN-v11",
+    "QFAN-v12"
+  ],
+  "manifest": "MACHINE1_SOURCE_INVENTORY.jsonl",
+  "secondary_repo": "wuwangwansui/FMO",
+  "secondary_status": "uploaded_5520_FMO_files_plus_264_reports_plus_1992_releases_plus_5118_runs_plus_workspace_benchmark_original_workbench",
+  "secondary_workers": 128,
+  "secondary_failed_files": 0,
+  "secondary_remote_prefix": "FMO_20261231/mirror_machine1/",
+  "secondary_last_update_utc": "2026-12-31T06:07:15.741135+00:00"
+}
