@@ -1,0 +1,23 @@
+{
+  "utc": null,
+  "machine_name": null,
+  "operator": null,
+  "account": null,
+  "repositories": [],
+  "prefixes": [],
+  "claimed_tasks": [],
+  "planned_files": 0,
+  "completed_files": 0,
+  "planned_bytes": 0,
+  "uploaded_bytes": 0,
+  "reused_bytes": 0,
+  "instant_speed_MBps": 0.0,
+  "mean_speed_MBps": 0.0,
+  "workers": 128,
+  "last_commit": null,
+  "rate_limit_state": "clear",
+  "http_429_count": 0,
+  "errors": [],
+  "eta_minutes": null,
+  "status": "queued"
+}
