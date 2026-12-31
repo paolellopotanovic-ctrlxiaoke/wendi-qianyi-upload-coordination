@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-31T06:17:20Z",
+  "machine_name": "machine1",
+  "operator": "FMO coordinator",
+  "account_primary": "xinshixiaojie",
+  "account_mirror": "wuwangwansui",
+  "workers_runs": 96,
+  "workers_misc": 128,
+  "measured_runs_bytes": 999964848,
+  "measured_runs_elapsed_seconds": 299.5,
+  "measured_runs_mean_MBps": 3.34,
+  "target_MBps": 60.0,
+  "target_met": false,
+  "why_target_not_met": "ModelScope commit batching and server-side request latency dominate this small-file workload. Increasing workers beyond 128 would not bypass account commit limits.",
+  "successful_files": 0,
+  "failed_files": 0,
+  "next_optimization": "pack small files into 256-512 MiB archives, upload large checkpoint/result blobs in parallel across independent accounts, keep one writer per repository, and use remote SHA reuse",
+  "token_policy": "not recorded"
+}
