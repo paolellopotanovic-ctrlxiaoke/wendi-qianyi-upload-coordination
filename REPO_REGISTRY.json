@@ -1,0 +1,56 @@
+{
+  "generated_utc": "2026-12-31T05:16:31.705489+00:00",
+  "owner": "xinshixiaojie",
+  "repositories": [
+    {
+      "id": "xinshixiaojie/cirRNA",
+      "size": 55577965567,
+      "last_modified": "2026-12-31T05:16:20+00:00"
+    },
+    {
+      "id": "xinshixiaojie/psib",
+      "size": 64629630262,
+      "last_modified": "2026-12-31T05:13:37+00:00"
+    },
+    {
+      "id": "xinshixiaojie/tixi",
+      "size": 681292426,
+      "last_modified": "2026-12-29T08:34:47+00:00"
+    },
+    {
+      "id": "xinshixiaojie/idr",
+      "size": 913931023753,
+      "last_modified": "2026-12-31T05:13:03+00:00"
+    },
+    {
+      "id": "xinshixiaojie/biangou",
+      "size": 1689197890,
+      "last_modified": "2026-12-31T05:13:37+00:00"
+    },
+    {
+      "id": "xinshixiaojie/qingyu",
+      "size": 827787,
+      "last_modified": "2026-12-27T13:26:41+00:00"
+    },
+    {
+      "id": "xinshixiaojie/fmo-affinity-benchmarks",
+      "size": 4017364744,
+      "last_modified": "2026-12-27T10:48:40+00:00"
+    },
+    {
+      "id": "xinshixiaojie/circrna-evidence-v6",
+      "size": 144660825728,
+      "last_modified": "2026-11-29T05:34:42+00:00"
+    },
+    {
+      "id": "xinshixiaojie/FMO",
+      "size": 1430177494,
+      "last_modified": "2026-12-31T05:09:36+00:00"
+    },
+    {
+      "id": "xinshixiaojie/rna",
+      "size": 13757597,
+      "last_modified": "2026-12-31T05:07:59+00:00"
+    }
+  ]
+}
