@@ -1,0 +1,9 @@
+{
+  "mirror_repo": "wuwangwansui/FMO",
+  "canonical_repo": "xinshixiaojie/FMO",
+  "canonical_prefix": "FMO_20261231/",
+  "mirror_prefix": "FMO_20261231/mirror_machine1/",
+  "purpose": "parallel acceleration mirror for processed FMO artifacts",
+  "raw_data_policy": "raw coordinates excluded; manifests and processing outputs retained",
+  "generated_utc": "2026-12-31T06:07:15.736630+00:00"
+}
