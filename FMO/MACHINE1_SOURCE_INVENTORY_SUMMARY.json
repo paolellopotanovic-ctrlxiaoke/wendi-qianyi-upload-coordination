@@ -1,0 +1,44 @@
+{
+  "generated_utc": "2026-12-31T05:33:22.738169+00:00",
+  "local_root": "/inspire/ssd/project/sais-lifescience/public/zqlin/wendiproject",
+  "scopes": {
+    "FMO": {
+      "included_files": 10517,
+      "included_bytes": 1733032281,
+      "excluded_coordinate_or_binary_files": 614
+    },
+    "FMO-core": {
+      "included_files": 119,
+      "included_bytes": 652595,
+      "excluded_coordinate_or_binary_files": 0
+    },
+    "FMO_server": {
+      "included_files": 18728,
+      "included_bytes": 85316506158,
+      "excluded_coordinate_or_binary_files": 2546
+    },
+    "FMO_experiments": {
+      "included_files": 8327,
+      "included_bytes": 8205486880,
+      "excluded_coordinate_or_binary_files": 2756
+    },
+    "QFAN-v10": {
+      "included_files": 108641,
+      "included_bytes": 8780696518,
+      "excluded_coordinate_or_binary_files": 6018
+    },
+    "QFAN-v11": {
+      "included_files": 75596,
+      "included_bytes": 6724682808,
+      "excluded_coordinate_or_binary_files": 1611
+    },
+    "QFAN-v12": {
+      "included_files": 70350,
+      "included_bytes": 8275603425,
+      "excluded_coordinate_or_binary_files": 1424
+    }
+  },
+  "total_included_files": 292278,
+  "total_included_bytes": 119036660665,
+  "policy": "raw coordinates and reproducible runtime caches excluded; manifests, processed outputs, code, reports and checkpoints included"
+}
